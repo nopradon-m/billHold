@@ -1,0 +1,1056 @@
+Screens:
+  PrintScreen_1:
+    Properties:
+      Height: =1123
+      OnVisible: =Set(varTimer,false);
+      Width: =794
+    Children:
+      - Image2:
+          Control: Image@2.2.3
+          Properties:
+            Height: =87
+            Image: =HeaderSonic2
+            Visible: =If(DataCardValue25.Selected.Value = "SON",true,false)
+            Width: =705
+            X: =44
+            Y: =26
+      - Image1:
+          Control: Image@2.2.3
+          Properties:
+            Height: =87
+            Image: =HeaderSTH2
+            Visible: =If(DataCardValue25.Selected.Value = "STH",true,false)
+            Width: =705
+            X: =44
+            Y: =26
+      - Icon5_1:
+          Control: Classic/Icon@2.5.0
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Color: =RGBA(0, 18, 107, 1)
+            Height: =41
+            Icon: =Icon.Print
+            OnSelect: =Print()
+            Visible: =Not PrintScreen_1.Printing
+            Width: =50
+            X: =693
+            Y: =15
+      - Gallery3_3:
+          Control: Gallery@2.15.0
+          Variant: BrowseLayout_Vertical_OneTextVariant_ver4.0
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            DisplayMode: =DisplayMode.Disabled
+            Height: =610
+            Items: =Filter(billHoldDetail, Title = DataCardValue17.Text)
+            TemplateSize: =31
+            Width: =748
+            X: =23
+            Y: =404
+          Children:
+            - TextInput4_22:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  Align: =Align.Center
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Default: =ThisItem.lineNumber
+                  DisabledColor: =RGBA(0, 0, 0, 1)
+                  DisabledFill: =RGBA(255, 255, 255, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =31
+                  HoverBorderColor: =RGBA(0, 18, 107, 1)
+                  HoverFill: =RGBA(186, 202, 226, 1)
+                  LineHeight: =1
+                  OnChange: =
+                  OnSelect: =Select(Parent)
+                  PaddingLeft: =5
+                  RadiusBottomLeft: =0
+                  RadiusBottomRight: =0
+                  RadiusTopLeft: =0
+                  RadiusTopRight: =0
+                  Size: =10
+                  Width: =31
+                  X: =22
+            - TextInput4_23:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  Align: =Align.Center
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Default: =ThisItem.MPN
+                  DisabledColor: =RGBA(0, 0, 0, 1)
+                  DisabledFill: =RGBA(255, 255, 255, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =31
+                  HoverBorderColor: =RGBA(0, 18, 107, 1)
+                  HoverFill: =RGBA(186, 202, 226, 1)
+                  OnChange: =
+                  OnSelect: =Select(Parent)
+                  RadiusBottomLeft: =0
+                  RadiusBottomRight: =0
+                  RadiusTopLeft: =0
+                  RadiusTopRight: =0
+                  Size: =8
+                  Width: =170
+                  X: =53
+            - lineID2_1:
+                Control: Label@2.5.1
+                Properties:
+                  Height: =31
+                  Text: =ThisItem.ID
+                  Visible: =false
+                  X: =168
+            - TextInput4_24:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  Align: =Align.Center
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Default: =ThisItem.Description
+                  DisabledColor: =RGBA(0, 0, 0, 1)
+                  DisabledFill: =RGBA(255, 255, 255, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =31
+                  HoverBorderColor: =RGBA(0, 18, 107, 1)
+                  HoverFill: =RGBA(186, 202, 226, 1)
+                  OnChange: =
+                  OnSelect: =Select(Parent)
+                  RadiusBottomLeft: =0
+                  RadiusBottomRight: =0
+                  RadiusTopLeft: =0
+                  RadiusTopRight: =0
+                  Size: =9
+                  Width: =344
+                  X: =223
+            - TextInput4_25:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  Align: =Align.Center
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Default: =ThisItem.QTY
+                  DisabledColor: =RGBA(0, 0, 0, 1)
+                  DisabledFill: =RGBA(255, 255, 255, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =31
+                  HoverBorderColor: =RGBA(0, 18, 107, 1)
+                  HoverFill: =RGBA(186, 202, 226, 1)
+                  OnChange: =
+                  OnSelect: =Select(Parent)
+                  PaddingLeft: =5
+                  RadiusBottomLeft: =0
+                  RadiusBottomRight: =0
+                  RadiusTopLeft: =0
+                  RadiusTopRight: =0
+                  Size: =10
+                  Width: =110
+                  X: =567
+            - TextInput4_29:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  Align: =Align.Center
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Default: =ThisItem.kUnit
+                  DisabledColor: =RGBA(0, 0, 0, 1)
+                  DisabledFill: =RGBA(255, 255, 255, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =31
+                  HoverBorderColor: =RGBA(0, 18, 107, 1)
+                  HoverFill: =RGBA(186, 202, 226, 1)
+                  OnChange: =
+                  OnSelect: =Select(Parent)
+                  PaddingLeft: =5
+                  RadiusBottomLeft: =0
+                  RadiusBottomRight: =0
+                  RadiusTopLeft: =0
+                  RadiusTopRight: =0
+                  Size: =10
+                  Width: =59
+                  X: =678
+            - Separator1_3:
+                Control: Rectangle@2.3.0
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Fill: =RGBA(0, 18, 107, 1)
+                  Height: =0
+                  OnSelect: =Select(Parent)
+                  Width: =Parent.TemplateWidth
+                  Y: =28
+      - Label1_17:
+          Control: Label@2.5.1
+          Properties:
+            Align: =Align.Center
+            BorderColor: =RGBA(166, 166, 166, 1)
+            BorderThickness: =2
+            DisabledBorderColor: =RGBA(0, 0, 0, 0)
+            Fill: =RGBA(204, 204, 204, 1)
+            FocusedBorderColor: =Label1_17.BorderColor
+            FocusedBorderThickness: =4
+            Font: =Font.'Segoe UI'
+            FontWeight: =FontWeight.Semibold
+            Height: =36
+            HoverBorderColor: =Label1_17.BorderColor
+            HoverColor: =Label1_17.Color
+            HoverFill: =Label1_17.Fill
+            PressedBorderColor: =Label1_17.BorderColor
+            PressedColor: =Label1_17.Color
+            PressedFill: =Label1_17.Fill
+            Size: =10
+            Text: ="No"
+            Width: =31
+            X: =45
+            Y: =368
+      - Label1_18:
+          Control: Label@2.5.1
+          Properties:
+            Align: =Align.Center
+            BorderColor: =RGBA(166, 166, 166, 1)
+            BorderThickness: =2
+            DisabledBorderColor: =RGBA(0, 0, 0, 0)
+            Fill: =RGBA(204, 204, 204, 1)
+            FocusedBorderColor: =Label1_18.BorderColor
+            FocusedBorderThickness: =4
+            Font: =Font.'Segoe UI'
+            FontWeight: =FontWeight.Semibold
+            Height: =36
+            HoverBorderColor: =Label1_18.BorderColor
+            HoverColor: =Label1_18.Color
+            HoverFill: =Label1_18.Fill
+            PressedBorderColor: =Label1_18.BorderColor
+            PressedColor: =Label1_18.Color
+            PressedFill: =Label1_18.Fill
+            Size: =10
+            Text: ="MPN"
+            Width: =170
+            X: =76
+            Y: =368
+      - Label1_19:
+          Control: Label@2.5.1
+          Properties:
+            Align: =Align.Center
+            BorderColor: =RGBA(166, 166, 166, 1)
+            BorderThickness: =2
+            DisabledBorderColor: =RGBA(0, 0, 0, 0)
+            Fill: =RGBA(204, 204, 204, 1)
+            FocusedBorderColor: =Label1_19.BorderColor
+            FocusedBorderThickness: =4
+            Font: =Font.'Segoe UI'
+            FontWeight: =FontWeight.Semibold
+            Height: =36
+            HoverBorderColor: =Label1_19.BorderColor
+            HoverColor: =Label1_19.Color
+            HoverFill: =Label1_19.Fill
+            PressedBorderColor: =Label1_19.BorderColor
+            PressedColor: =Label1_19.Color
+            PressedFill: =Label1_19.Fill
+            Size: =10
+            Text: ="Description"
+            Width: =344
+            X: =246
+            Y: =368
+      - Label1_24:
+          Control: Label@2.5.1
+          Properties:
+            Align: =Align.Center
+            BorderColor: =RGBA(166, 166, 166, 1)
+            BorderThickness: =2
+            DisabledBorderColor: =RGBA(0, 0, 0, 0)
+            Fill: =RGBA(204, 204, 204, 1)
+            FocusedBorderColor: =Label1_24.BorderColor
+            FocusedBorderThickness: =4
+            Font: =Font.'Segoe UI'
+            FontWeight: =FontWeight.Semibold
+            Height: =36
+            HoverBorderColor: =Label1_24.BorderColor
+            HoverColor: =Label1_24.Color
+            HoverFill: =Label1_24.Fill
+            PressedBorderColor: =Label1_24.BorderColor
+            PressedColor: =Label1_24.Color
+            PressedFill: =Label1_24.Fill
+            Size: =10
+            Text: ="Unit"
+            Width: =59
+            X: =701
+            Y: =368
+      - Label6_26:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =37
+            PaddingBottom: =10
+            Text: |+
+              ="Delivered By"
+
+
+
+
+
+            Width: =119
+            X: =76
+            Y: =1014
+      - Label6_29:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =37
+            PaddingBottom: =10
+            Text: ="Recevied By"
+            Width: =123
+            X: =478
+            Y: =1016
+      - Label6_28:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =36
+            PaddingBottom: =0
+            Text: |+
+              ="-------------------------"
+
+
+
+
+
+            Width: =183
+            X: =195
+            Y: =1016
+      - Label6_27:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =36
+            PaddingBottom: =0
+            Text: |+
+              ="-------------------------"
+
+
+
+
+
+            Width: =178
+            X: =606
+            Y: =1015
+      - Label6_30:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =38
+            PaddingBottom: =10
+            Size: =10
+            Text: |+
+              ="Date"
+
+
+
+
+
+            Width: =53
+            X: =76
+            Y: =1048
+      - Label6_31:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =38
+            PaddingBottom: =10
+            Size: =10
+            Text: |+
+              ="Date"
+
+
+
+
+
+            Width: =53
+            X: =478
+            Y: =1048
+      - Label10_75:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =83
+            LineHeight: =2
+            PaddingTop: =0
+            Size: =9
+            Text: =DataCardValue3.Text
+            Width: =395
+            X: =168
+            Y: =160
+      - Label10_56:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =31
+            Size: =10
+            Text: |-
+              ="Customer Code: "
+            Width: =124
+            X: =44
+            Y: =129
+      - Label10_57:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =31
+            Size: =10
+            Text: =DataCardValue2.Text
+            Width: =92
+            X: =168
+            Y: =129
+      - Label10_58:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =31
+            Size: =10
+            Text: |-
+              ="Customer Name: "
+            Width: =124
+            X: =260
+            Y: =129
+      - Label10_59:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =31
+            Size: =9
+            Text: =DataCardValue1.Text
+            Width: =222
+            X: =384
+            Y: =129
+      - Label10_74:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =83
+            PaddingRight: =0
+            Size: =10
+            Text: |-
+              ="Address: "
+            Width: =124
+            X: =44
+            Y: =160
+      - Label10_76:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =83
+            Size: =10
+            Text: |-
+              ="Tel : "
+            Width: =81
+            X: =563
+            Y: =160
+      - Label10_77:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =83
+            Size: =9
+            Text: =DataCardValue24.Text
+            Width: =116
+            X: =644
+            Y: =160
+      - Label10_86:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =31
+            Size: =10
+            Text: |-
+              ="Sales Person : "
+            Width: =114
+            X: =337
+            Y: =274
+      - Label10_87:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =31
+            Size: =8
+            Text: =DataCardValue5.Text
+            Width: =112
+            X: =451
+            Y: =274
+      - Label10_72:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =31
+            PaddingRight: =0
+            Size: =10
+            Text: ="Hold No "
+            Width: =71
+            X: =606
+            Y: =129
+      - Label10_73:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =31
+            Size: =10
+            Text: =DataCardValue7.Text
+            Width: =83
+            X: =677
+            Y: =129
+      - Label10_88:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =31
+            Size: =8
+            Text: |-
+              ="SO Number: "
+            Width: =81
+            X: =563
+            Y: =274
+      - Label10_89:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =31
+            Size: =10
+            Text: =DataCardValue37.Text
+            Width: =116
+            X: =644
+            Y: =274
+      - Label10_84:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =31
+            Size: =10
+            Text: |-
+              ="Create by: "
+            Width: =124
+            X: =44
+            Y: =274
+      - Label10_85:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =31
+            Size: =8
+            Text: =TextInput1_1.Text
+            Width: =169
+            X: =168
+            Y: =274
+      - Label10_78:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =31
+            Size: =10
+            Text: |-
+              ="Created Date : "
+            Width: =124
+            X: =44
+            Y: =243
+      - Label10_79:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =31
+            Size: =10
+            Text: =Text(DateValue(DataCardValue13.Text), "dd/mm/yyyy")
+            Width: =169
+            X: =168
+            Y: =243
+      - Label10_80:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =31
+            PaddingRight: =0
+            Size: =10
+            Text: ="Contact Person  "
+            Width: =114
+            X: =337
+            Y: =243
+      - Label10_81:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =31
+            Size: =10
+            Text: =DataCardValue4.Text
+            Width: =112
+            X: =451
+            Y: =243
+      - Label10_82:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =31
+            PaddingRight: =0
+            Size: =8
+            Text: |-
+              ="SO Amount:  "
+            Width: =81
+            X: =563
+            Y: =243
+      - Label10_83:
+          Control: Label@2.5.1
+          Group: Group4_3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =31
+            Size: =10
+            Text: =Text(Value(DataCardValue54.Text), "#,##.#", "th-TH")
+            Width: =116
+            X: =644
+            Y: =243
+      - Label1_20:
+          Control: Label@2.5.1
+          Properties:
+            Align: =Align.Center
+            BorderColor: =RGBA(166, 166, 166, 1)
+            BorderThickness: =2
+            DisabledBorderColor: =RGBA(0, 0, 0, 0)
+            Fill: =RGBA(204, 204, 204, 1)
+            FocusedBorderColor: =Label1_20.BorderColor
+            FocusedBorderThickness: =4
+            Font: =Font.'Segoe UI'
+            FontWeight: =FontWeight.Semibold
+            Height: =36
+            HoverBorderColor: =Label1_20.BorderColor
+            HoverColor: =Label1_20.Color
+            HoverFill: =Label1_20.Fill
+            PressedBorderColor: =Label1_20.BorderColor
+            PressedColor: =Label1_20.Color
+            PressedFill: =Label1_20.Fill
+            Size: =10
+            Text: ="QTY"
+            Width: =110
+            X: =590
+            Y: =368
+      - Icon7_1:
+          Control: Classic/Icon@2.5.0
+          Properties:
+            Height: =44
+            Icon: =Icon.ChevronLeft
+            OnSelect: =Back();
+            Visible: =Not PrintScreen_1.Printing
+            Width: =48
+            X: =36
+            Y: =12
+      - Form2_2:
+          Control: Form@2.4.4
+          Layout: Vertical
+          Properties:
+            DataSource: =billHoldRequest
+            Height: =192
+            Item: =LookUp(billHoldRequest,ID = Value(DataCardValue47.Text))
+            NumberOfColumns: =2
+            OnSuccess: |-
+              =Back();
+              Refresh(billHoldRequest);
+              ClearCollect(BHList,billHoldRequest);
+              Navigate(HomeScreen);
+            Visible: =false
+            Width: =794
+            Y: =558
+          Children:
+            - Title_DataCard2_2:
+                Control: TypedDataCard@1.0.7
+                Variant: TextualEdit
+                Properties:
+                  DataField: ="Title"
+                  Default: =ThisItem.Title
+                  DisplayName: =DataSourceInfo([@billHoldRequest],DataSourceInfo.DisplayName,'Title')
+                  MaxLength: =DataSourceInfo([@billHoldRequest], DataSourceInfo.MaxLength, 'Title')
+                  Required: =true
+                  Update: =DataCardValue44_2.Value
+                  Visible: =false
+                  Width: =397
+                  X: =0
+                  Y: =0
+                Children:
+                  - StarVisible19_2:
+                      Control: Text@0.0.51
+                      MetadataKey: FieldRequired
+                      Properties:
+                        Align: ='TextCanvas.Align'.Center
+                        Height: =30
+                        Text: ="*"
+                        Visible: =And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)
+                        Width: =30
+                        Y: =DataCardKey44_2.Y
+                  - DataCardKey44_2:
+                      Control: Text@0.0.51
+                      MetadataKey: FieldName
+                      Properties:
+                        Height: =22
+                        Text: =Parent.DisplayName
+                        Weight: ='TextCanvas.Weight'.Semibold
+                        Width: =Parent.Width - 48
+                        Wrap: =false
+                        X: =24
+                        Y: =10
+                  - DataCardValue44_2:
+                      Control: TextInput@0.0.54
+                      MetadataKey: FieldValue
+                      Properties:
+                        AccessibleLabel: =Parent.DisplayName
+                        DisplayMode: =Parent.DisplayMode
+                        Mode: ="'TextInputCanvas.Mode'.TextInputModeSingleLine"
+                        Required: =Parent.Required
+                        ValidationState: =If(IsBlank(Parent.Error), "None", "Error")
+                        Value: =Parent.Default
+                        Width: =Parent.Width - 48
+                        X: =24
+                        Y: =DataCardKey44_2.Y + DataCardKey44_2.Height + 4
+                  - ErrorMessage19_2:
+                      Control: Text@0.0.51
+                      MetadataKey: ErrorMessage
+                      Properties:
+                        Height: =30
+                        Text: =Parent.Error
+                        Visible: =And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)
+                        Width: =Parent.Width - 48
+                        X: =24
+                        Y: =DataCardValue44_2.Y + DataCardValue44_2.Height
+            - ID_DataCard1_2:
+                Control: TypedDataCard@1.0.7
+                Variant: TextualView
+                Properties:
+                  DataField: ="ID"
+                  Default: =ThisItem.ID
+                  DisplayName: =DataSourceInfo([@billHoldRequest],DataSourceInfo.DisplayName,'ID')
+                  Required: =false
+                  Visible: =false
+                  Width: =397
+                  X: =1
+                  Y: =0
+                Children:
+                  - DataCardKey45_2:
+                      Control: Text@0.0.51
+                      MetadataKey: FieldName
+                      Properties:
+                        Height: =22
+                        Text: =Parent.DisplayName
+                        Weight: ='TextCanvas.Weight'.Semibold
+                        Width: =Parent.Width - 48
+                        Wrap: =false
+                        X: =24
+                        Y: =10
+                  - DataCardValue45_2:
+                      Control: TextInput@0.0.54
+                      MetadataKey: FieldValue
+                      Properties:
+                        AccessibleLabel: =Parent.DisplayName
+                        DisplayMode: =DisplayMode.View
+                        Mode: ="'TextInputCanvas.Mode'.TextInputModeSingleLine"
+                        Required: =Parent.Required
+                        ValidationState: =If(IsBlank(Parent.Error), "None", "Error")
+                        Value: =Parent.Default
+                        Width: =Parent.Width - 48
+                        X: =24
+                        Y: =DataCardKey45_2.Y + DataCardKey45_2.Height + 4
+            - Status_DataCard2_2:
+                Control: TypedDataCard@1.0.7
+                Variant: ComboBoxEdit
+                Properties:
+                  DataField: ="Status"
+                  Default: =ThisItem.Status
+                  DisplayName: =DataSourceInfo([@billHoldRequest],DataSourceInfo.DisplayName,'Status')
+                  Required: =false
+                  Update: |-
+                    =If(sumQTYWH_1.Text = sumHoldWH_1.Text,{Value: "Completed"},{Value: "Waiting For Shipment"})
+                  Width: =397
+                  X: =0
+                  Y: =1
+                Children:
+                  - StarVisible20_2:
+                      Control: Text@0.0.51
+                      MetadataKey: FieldRequired
+                      Properties:
+                        Align: ='TextCanvas.Align'.Center
+                        Height: =20
+                        Text: ="*"
+                        Visible: =And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)
+                        Width: =30
+                        Y: =DataCardKey46_2.Y
+                  - DataCardKey46_2:
+                      Control: Text@0.0.51
+                      MetadataKey: FieldName
+                      Properties:
+                        Height: =22
+                        Text: =Parent.DisplayName
+                        Weight: ='TextCanvas.Weight'.Semibold
+                        Width: =Parent.Width - 48
+                        Wrap: =false
+                        X: =24
+                        Y: =10
+                  - DataCardValue46_2:
+                      Control: ComboBox@0.0.51
+                      MetadataKey: FieldValue
+                      Properties:
+                        AccessibleLabel: =Parent.DisplayName
+                        DefaultSelectedItems: |-
+                          =If(sumQTYWH_1.Text = sumHoldWH_1.Text,{Value: "Completed"},{Value: "Waiting For Shipment"})
+                        DisplayMode: =Parent.DisplayMode
+                        Items: =Choices([@billHoldRequest].'Status')
+                        Required: =Parent.Required
+                        ValidationState: =If(IsBlank(Parent.Error), "None", "Error")
+                        Width: =Parent.Width - 48
+                        X: =24
+                        Y: =DataCardKey46_2.Y + DataCardKey46_2.Height + 4
+                  - ErrorMessage20_2:
+                      Control: Text@0.0.51
+                      MetadataKey: ErrorMessage
+                      Properties:
+                        Height: =30
+                        Text: =Parent.Error
+                        Visible: =And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)
+                        Width: =Parent.Width - 48
+                        X: =24
+                        Y: =DataCardValue46_2.Y + DataCardValue46_2.Height
+            - lastWHShipment_DataCard1_1:
+                Control: TypedDataCard@1.0.7
+                Variant: TextualEdit
+                Properties:
+                  DataField: ="lastWHShipment"
+                  Default: =ThisItem.lastWHShipment
+                  DisplayName: =DataSourceInfo([@billHoldRequest],DataSourceInfo.DisplayName,'lastWHShipment')
+                  MaxLength: =DataSourceInfo([@billHoldRequest], DataSourceInfo.MaxLength, 'lastWHShipment')
+                  Required: =false
+                  Update: =DataCardValue60_1.Value
+                  Width: =397
+                  X: =1
+                  Y: =1
+                Children:
+                  - StarVisible29_1:
+                      Control: Text@0.0.51
+                      MetadataKey: FieldRequired
+                      Properties:
+                        Align: ='TextCanvas.Align'.Center
+                        Height: =30
+                        Text: ="*"
+                        Visible: =And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)
+                        Width: =30
+                        Y: =DataCardKey60_1.Y
+                  - DataCardKey60_1:
+                      Control: Text@0.0.51
+                      MetadataKey: FieldName
+                      Properties:
+                        Height: =22
+                        Text: =Parent.DisplayName
+                        Weight: ='TextCanvas.Weight'.Semibold
+                        Width: =Parent.Width - 48
+                        Wrap: =false
+                        X: =24
+                        Y: =10
+                  - DataCardValue60_1:
+                      Control: TextInput@0.0.54
+                      MetadataKey: FieldValue
+                      Properties:
+                        AccessibleLabel: =Parent.DisplayName
+                        DisplayMode: =Parent.DisplayMode
+                        Mode: ="'TextInputCanvas.Mode'.TextInputModeSingleLine"
+                        Required: =Parent.Required
+                        ValidationState: =If(IsBlank(Parent.Error), "None", "Error")
+                        Value: =Text(Today(),"dd/mm/yyyy")
+                        Width: =Parent.Width - 48
+                        X: =24
+                        Y: =DataCardKey60_1.Y + DataCardKey60_1.Height + 4
+                  - ErrorMessage29_1:
+                      Control: Text@0.0.51
+                      MetadataKey: ErrorMessage
+                      Properties:
+                        Height: =30
+                        Text: =Parent.Error
+                        Visible: =And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)
+                        Width: =Parent.Width - 48
+                        X: =24
+                        Y: =DataCardValue60_1.Y + DataCardValue60_1.Height
+      - sumQTYWH_1:
+          Control: Text@0.0.51
+          Properties:
+            Text: =Sum(Gallery3_3.AllItems,QTY)
+            Visible: =false
+            X: =478
+            Y: =507
+      - sumHoldWH_1:
+          Control: Text@0.0.51
+          Properties:
+            Text: =Sum(Gallery3_3.AllItems,qtySent)
+            Visible: =false
+            Width: =70
+            X: =574
+            Y: =507
+      - Timer1_1:
+          Control: Timer@2.1.0
+          Properties:
+            Duration: =1000
+            OnTimerEnd: |-
+              =SubmitForm(Form2_2);
+              Set(varTimer,false);
+            Reset: =true
+            Start: =varTimer
+            Visible: =false
+            X: =299
+            Y: =12
+      - Label10_90:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =31
+            Size: =10
+            Text: |-
+              ="Ship Date : "
+            Width: =114
+            X: =337
+            Y: =305
+      - Label10_91:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =31
+            Size: =8
+            Text: =DataCardValue42.Text
+            Width: =112
+            X: =451
+            Y: =305
+      - Label10_92:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =31
+            Size: =8
+            Text: |-
+              ="Count Date: "
+            Width: =81
+            X: =563
+            Y: =305
+      - Label10_93:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =31
+            Size: =10
+            Text: =DataCardValue55.Text
+            Width: =116
+            X: =644
+            Y: =305
+      - Label10_94:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Bold
+            Height: =31
+            Size: =10
+            Text: |-
+              ="Hold Date: "
+            Width: =124
+            X: =44
+            Y: =305
+      - Label10_95:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            BorderThickness: =1
+            Font: =Font.'Open Sans'
+            Height: =31
+            Size: =8
+            Text: =DataCardValue40.Text
+            Width: =169
+            X: =168
+            Y: =305
